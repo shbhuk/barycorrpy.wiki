@@ -3,9 +3,8 @@ Steps to install barycorrpy from github -
 ### Steps to Install from GitHub 
 Linux/Unix systems - 
 1. In the terminal - 
-`git clone 
+`git clone https://github.com/shbhuk/barycorrpy`
 
-`
 2. In the repository directory 
 `sudo python setup.py install`
 
@@ -19,5 +18,8 @@ Windows -
  2. Install pip - [pip for Windows](https://pip.pypa.io/en/stable/installing/)
  3. In cmd or git cmd - 
   `pip install git+https://github.com/shbhuk/barycorrpy.git`
+
+
  
+
  
