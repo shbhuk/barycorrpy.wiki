@@ -14,8 +14,9 @@ To do this, it takes into consideration the following -
 
 Contents : 
 
-- Installation
-- Getting Started
-- Dependencies
+- [Installation](https://github.com/shbhuk/barycorrpy/wiki/Installation)
+- [Getting Started](https://github.com/shbhuk/barycorrpy/wiki/Getting-Started)
+- [Dependencies](https://github.com/shbhuk/barycorrpy/wiki/Dependencies)
+- [FAQ](https://github.com/shbhuk/barycorrpy/wiki/FAQ)
 
 
