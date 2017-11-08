@@ -13,6 +13,10 @@ OR
 1. In the terminal - 
  `pip install git+https://github.com/shbhuk/barycorrpy.git`
 
+OR
+1. In the terminal - 
+`pip install git+ssh://git@github.com/shbhuk/barycorrpy.git`
+
 Windows - 
  1. Install Git - [Git for Windows](https://git-for-windows.github.io/)
  2. Install pip - [pip for Windows](https://pip.pypa.io/en/stable/installing/)
