@@ -4,7 +4,7 @@ To import it -
 
 `import sample_script from barycorrpy  `   
 
-To access the results - 
+To access the results -    
 `print(sample_script.result)   `  
 `print(sample_script.result2)  `  
 `print(sample_script.result3)  `  
