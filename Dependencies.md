@@ -17,7 +17,7 @@ On running `call_bcpy()` for the first time -
 
 2. Ephemerides from jplephem.
 
-3. Leap Second [file](http://maia.usno.navy.mil/ser7/tai-utc.dat) to account for differences between TAI and UTC. 
+3. Leap Second [file](http://maia.usno.navy.mil/ser7/tai-utc.dat) (`leap_sec.txt`) to account for differences between TAI and UTC. 
 This will be accompanied by the creation of an auxiliary file called `leapsec_log.txt` to check for when the leap second file needs to be updated. 
 
 4. The `hip2.dat` file is included with the package installation and is the Hipparcos catalogue. It can be used to extract positional information of the star.
