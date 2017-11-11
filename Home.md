@@ -18,5 +18,6 @@ Contents :
 - [Getting Started](https://github.com/shbhuk/barycorrpy/wiki/Getting-Started)
 - [Dependencies](https://github.com/shbhuk/barycorrpy/wiki/Dependencies)
 - [FAQ](https://github.com/shbhuk/barycorrpy/wiki/FAQ)
+- [Leap Second Management](https://github.com/shbhuk/barycorrpy/wiki/Leap-Second-Management)
 
 
