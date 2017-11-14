@@ -15,7 +15,7 @@ On importing the package for the first time -
 
 On running `call_bcpy()` for the first time - 
 
-2. Ephemerides from jplephem.
+2. Ephemerides from jplephem. The default is set to DE430, this file would be downloaded the first time barycorrpy is run. This ephemeris is about 100MB in size. 
 
 3. Leap Second [file](http://maia.usno.navy.mil/ser7/tai-utc.dat) (`leap_sec.txt`) to account for differences between TAI and UTC. 
 This will be accompanied by the creation of an auxiliary file called `leapsec_log.txt` to check for when the leap second file needs to be updated. 
