@@ -21,7 +21,7 @@ The code requires the following stellar positional parameters -
 5) Parallax 
 6) Epoch of coordinates
 
-These can be either entered manually or the user can just enter the Hipparcos Catalogue ID and the parameters will be queried from the catalogue. Access to the web is not required for this as the catalogue is installed with the package install (~33MB).
+These can be either entered manually by the user, or they can just enter the Hipparcos Catalogue ID and the parameters will be queried from the catalogue. Access to the web is not required for this as the catalogue is installed with the package install (~33MB).
 
 The user can also use [Astroquery](https://astroquery.readthedocs.io/en/latest/) to obtain these.
 
