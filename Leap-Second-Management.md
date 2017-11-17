@@ -7,3 +7,7 @@ The leap seconds are announced when the difference between UTC and TAI approache
 
 ![Flowchart which shows how the leap second management routine works](https://github.com/shbhuk/barycorrpy/blob/master/barycorrpy/imgs/Leap%20second%20management%20(1).png)
 
+
+
+The only exception to this would be if the time that is being converted from UTC to TDB, is before the file was last updated. In that case, since all the leap seconds till that date have already been included, no error will be given. 
+Eg. If the file was last updated on 2017 - December - 1 12:00, and the routine is being run to convert 2017 - November - 4 12:00 from UTC to TDB, then will not check for file staleness or prompt to download.
