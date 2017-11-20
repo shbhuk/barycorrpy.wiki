@@ -19,5 +19,6 @@ Contents :
 - [Dependencies](https://github.com/shbhuk/barycorrpy/wiki/Dependencies)
 - [FAQ](https://github.com/shbhuk/barycorrpy/wiki/FAQ)
 - [Leap Second Management](https://github.com/shbhuk/barycorrpy/wiki/Leap-Second-Management)
+- [Error Management](https://github.com/shbhuk/barycorrpy/wiki/Error-management)
 
 
