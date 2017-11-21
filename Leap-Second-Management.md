@@ -19,7 +19,7 @@ Eg. If the file was last updated on 2017 - December - 5 12:00, and the routine i
 Due to the strict adherence of Astropy to the ERFA/SOFA procedures, the leap seconds are hard coded into the code. 
 Thus updating to account for the announcement of a new leap second involves re-installing and compiling Astropy. To run our leap second management system - 
 
-    import utc_tdb   
+    import utc_tdb from barycorrpy  
     JDTDB,JDTT,warning,error=utc_tdb.JDUTC_to_JDTDB(JDUTC,fpath=leap_dir,leap_update=leap_update)   
 
     where - 
