@@ -3,7 +3,7 @@ We do not use Astropy for this correction due to the lack of an efficient mechan
 In this routine `utc_tdb.py`, we incorporate this is a stand alone file which is checked every time the code is run. 
 
 The leap seconds are announced when the difference between UTC and TAI approaches 1.0 second and is generally published in either January or July. To correct for this, the leap second file is downloaded from [here](http://maia.usno.navy.mil/ser7/tai-utc.dat). Further a log file `leapsec_log.txt` is created to check for how old is the file, and when it needs to b e updated. This contains the date of last update.    
-If the user wants to manually download the leap second file, then they can replace the leap second file and manually edit the log file (in the same datetime format) with date of download.
+If the user wants to manually download the leap second file, then they can replace the leap second file and manually edit the log file (in the same datetime format) with the UTC date of download.
 
 
 ![Flowchart which shows how the leap second management routine works](https://github.com/shbhuk/barycorrpy/blob/master/barycorrpy/imgs/Leap%20second%20management%20(1).png)
