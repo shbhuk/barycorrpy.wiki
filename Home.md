@@ -20,6 +20,9 @@ Contents :
 - [FAQ](https://github.com/shbhuk/barycorrpy/wiki/FAQ)
 - [Leap Second Management](https://github.com/shbhuk/barycorrpy/wiki/Leap-Second-Management)
 - [Error Management](https://github.com/shbhuk/barycorrpy/wiki/Error-management)
-- [Citation](https://github.com/shbhuk/barycorrpy/wiki/Citation)
+
+
+## Citation 
+Guidelines to cite this package can be found [here](https://github.com/AASJournals/Tutorials/blob/master/Repositories/CitingRepositories.md)
 
 
