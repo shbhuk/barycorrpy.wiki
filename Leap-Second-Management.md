@@ -13,3 +13,24 @@ The only exception to this would be if the time that is being converted from UTC
 
 
 Eg. If the file was last updated on 2017 - December - 5 12:00, and the routine is being run to convert 2017 - November - 4 12:00 from UTC to TDB, then will not check for file staleness or prompt to download.
+
+
+### Running Leap Second Management
+Due to the strict adherence of Astropy to the ERFA/SOFA procedures, the leap seconds are hard coded into the code. 
+Thus updating to account for the announcement of a new leap second involves re-installing and compiling Astropy. To run our leap second management system - 
+
+    import utc_tdb   
+    JDTDB,JDTT,warning,error=utc_tdb.JDUTC_to_JDTDB(JDUTC,fpath=leap_dir,leap_update=leap_update)   
+
+    where - 
+    INPUT:
+        utctime : Enter UTC time as Astropy Time Object. In UTC Scale.
+    
+        fpath : Path to where the file would be saved. Default is script directory.
+        leap_update : If True, when the leap second file is more than 6 months old it will attempt to download a new one.
+                  If False, then will just give a warning message.     
+    
+    OUTPUT:
+        JDTDB : Julian Date Barycentric Dynamic Time (Astropy Time object)
+        JDTT: Julian Date Terrestrial Dynamic time (Astropy Time object)
+        warning,error : Warning and Error message if any from the routine
