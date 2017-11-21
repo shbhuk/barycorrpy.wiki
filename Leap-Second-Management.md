@@ -15,7 +15,7 @@ The only exception to this would be if the time that is being converted from UTC
 Eg. If the file was last updated on 2017 - December - 5 12:00, and the routine is being run to convert 2017 - November - 4 12:00 from UTC to TDB, then will not check for file staleness or prompt to download.
 
 
-### Running Leap Second Management
+### Running Leap Second Management (standalone)
 Due to the strict adherence of Astropy to the ERFA/SOFA procedures, the leap seconds are hard coded into Astropy. 
 Thus updating to account for the announcement of a new leap second involves re-installing / updating of Astropy by the user. To run our leap second management system - 
 
