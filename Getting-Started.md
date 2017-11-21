@@ -10,6 +10,7 @@ To import it, and access the results -
 
 
 The sample script can be copied and modified according to the observation parameters. The warning message that is output along with the velocity correction should be checked for any warning or error messages.
+## Input Parameters
 
 ### Stellar Parameters
 The code requires the following stellar positional parameters - 
@@ -29,7 +30,7 @@ For an observatory close to the equator an error in its coordinates of about 100
 Therefore the user can either enter the latitude, longitude and altitude of the observatory, or use the `astropy.coordinates.EarthLocation` routine. However the precision of the Astropy observatory database must be verified by the user. 
 
 
-## 1 cm/s precision
+### 1 cm/s precision
 For 1 cm/s precision in the barycentric velocity, the following precision is needed (these are detailed in [Wright et al. 2014](https://arxiv.org/pdf/1409.4774.pdf)).
 
 1) 0.2 sec in time of observation 
