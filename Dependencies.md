@@ -9,7 +9,7 @@ When the `setup.py` file is run during installation of BCPy, setuptools will att
 
 
 
-Further, these will be first time installations - 
+Further, these will be first time installations: 
 On importing the package for the first time - 
 1. IERS bulletin using the Astropy utility . Updated either when the file is more than 30 days old, or when a date is queried that it does not cover. 
 
