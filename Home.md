@@ -23,6 +23,7 @@ Contents :
 
 
 ## Citation 
+To cite using this code you can cite this paper - [INSERT]
 Guidelines to cite this package can be found [here](https://github.com/AASJournals/Tutorials/blob/master/Repositories/CitingRepositories.md).
 
 
