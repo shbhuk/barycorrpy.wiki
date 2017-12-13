@@ -13,12 +13,12 @@ To do this, it takes into consideration the following -
 
 Contents : 
 
-- [Installation](https://github.com/shbhuk/barycorrpy/wiki/Installation)
-- [Getting Started](https://github.com/shbhuk/barycorrpy/wiki/Getting-Started)
-- [Dependencies](https://github.com/shbhuk/barycorrpy/wiki/Dependencies)
-- [FAQ](https://github.com/shbhuk/barycorrpy/wiki/FAQ)
-- [Leap Second Management](https://github.com/shbhuk/barycorrpy/wiki/Leap-Second-Management)
-- [Error Management](https://github.com/shbhuk/barycorrpy/wiki/Error-management)
+- [1. Installation](https://github.com/shbhuk/barycorrpy/wiki/Installation)
+- [2. Getting Started](https://github.com/shbhuk/barycorrpy/wiki/Getting-Started)
+- [3. Dependencies](https://github.com/shbhuk/barycorrpy/wiki/Dependencies)
+- [4. FAQ](https://github.com/shbhuk/barycorrpy/wiki/FAQ)
+- [5. Leap Second Management](https://github.com/shbhuk/barycorrpy/wiki/Leap-Second-Management)
+- [6. Error Management](https://github.com/shbhuk/barycorrpy/wiki/Error-management)
 
 
 ## Citation 
