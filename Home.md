@@ -18,6 +18,7 @@ Contents :
 - [4. FAQ](https://github.com/shbhuk/barycorrpy/wiki/4.-FAQ)
 - [5. Leap Second Management](https://github.com/shbhuk/barycorrpy/wiki/5.-Leap-Second-Management)
 - [6. Error Management](https://github.com/shbhuk/barycorrpy/wiki/6.-Error-management)
+- [7. Exposure Meter Calculation](https://github.com/shbhuk/barycorrpy/wiki/7.-Exposure-Meter-Calculation)
 
 
 ## Citation 
