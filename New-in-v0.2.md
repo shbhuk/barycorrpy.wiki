@@ -4,8 +4,7 @@ IN PROGRESS
 
 * Formatting and cleaning up
 * Include Exposure meter calculation
-* UTC 2 BJDTDB
-* Clean up
+* UTC_to_BJDTDB
 * Reduce ephem calls
 * JDUTC as float
-* data folder
+* /data folder
