@@ -10,6 +10,8 @@ To do this, it takes into consideration the following -
 7. Parallax
 8. Shapiro delay
 
+In v0.2 we have also added a JDUTC_to_BJDTDB converter. See [8. JDUTC_to_BJDTDB() converter](https://github.com/shbhuk/barycorrpy/wiki/8.-JDUTC_to_BJDTDB()-converter)
+
 Contents : 
 
 - [1. Installation](https://github.com/shbhuk/barycorrpy/wiki/1.-Installation)
@@ -19,6 +21,7 @@ Contents :
 - [5. Leap Second Management](https://github.com/shbhuk/barycorrpy/wiki/5.-Leap-Second-Management)
 - [6. Error Management](https://github.com/shbhuk/barycorrpy/wiki/6.-Error-management)
 - [7. Exposure Meter Calculation](https://github.com/shbhuk/barycorrpy/wiki/7.-Exposure-Meter-Calculation)
+- [8. JDUTC_to_BJDTDB() converter](https://github.com/shbhuk/barycorrpy/wiki/8.-JDUTC_to_BJDTDB()-converter)
 
 
 ## Citation 
