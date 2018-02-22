@@ -8,3 +8,4 @@ IN PROGRESS
 * Reduced ephem calls
 * JDUTC input as float
 * /data folder
+* vector zmeas
