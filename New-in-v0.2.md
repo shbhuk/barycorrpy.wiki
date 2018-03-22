@@ -9,3 +9,4 @@ IN PROGRESS
 * JDUTC input as float
 * /data folder
 * vector zmeas
+* Flux weighting function
