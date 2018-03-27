@@ -10,3 +10,5 @@ IN PROGRESS
 * /data folder
 * vector zmeas
 * Flux weighting function
+* Using Astroquery to query SIMBAD catalogue for target input
+* Check output of sample_script and print a statement
