@@ -1,6 +1,9 @@
 v0.2
 
-IN PROGRESS
+To install v0.2, you might need to install v0.1 
+
+pip uninstall barycorrpy
+pip install barycorrpy -U
 
 * Formatting and cleaning up
 * [Include Exposure meter calculation](https://github.com/shbhuk/barycorrpy/wiki/7.-Exposure-Meter-Calculation)
