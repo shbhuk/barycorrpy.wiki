@@ -29,4 +29,7 @@ To cite using this code you can cite this paper - [RNAAS](http://iopscience.iop.
 
 Guidelines to cite this package can be found [here](https://github.com/AASJournals/Tutorials/blob/master/Repositories/CitingRepositories.md).
 
+To sign up for updates, please join the Google Group linked here - 
+https://groups.google.com/forum/#!forum/barycorrpy
+
 
