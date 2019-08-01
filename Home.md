@@ -22,7 +22,7 @@ Contents :
 - [6. Error Management](https://github.com/shbhuk/barycorrpy/wiki/6.-Error-management)
 - [7. Exposure Meter Calculation](https://github.com/shbhuk/barycorrpy/wiki/7.-Exposure-Meter-Calculation)
 - [8. JDUTC to BJDTDB converter](https://github.com/shbhuk/barycorrpy/wiki/8.-JDUTC-to-BJDTDB-converter)
-
+- [9. Barycentric correction for Solar RV](https://github.com/shbhuk/barycorrpy/wiki/9.-Barycentric-correction-for-Solar-RV)
 
 ## Citation 
 To cite using this code you can cite this paper - [RNAAS](http://iopscience.iop.org/article/10.3847/2515-5172/aaa4b7).
