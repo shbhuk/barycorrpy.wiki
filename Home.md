@@ -10,12 +10,7 @@ To do this, it takes into consideration the following -
 7. Parallax
 8. Shapiro delay
 
-20180330: In v0.2 we have also added a JDUTC_to_BJDTDB converter. See [8. JDUTC to BJDTDB converter](https://github.com/shbhuk/barycorrpy/wiki/8.-JDUTC-to-BJDTDB-converter)
-
-20190801: In v0.3 we include barycentric corrections for Solar observations, as well as reflected light observations from other Solar system objects such as Vesta, Ceres, etc. See [9. Barycentric correction for Solar RV](https://github.com/shbhuk/barycorrpy/wiki/9.-Barycentric-correction-for-Solar-RV)
-
-
-Contents : 
+### Contents : 
 
 - [1. Installation](https://github.com/shbhuk/barycorrpy/wiki/1.-Installation)
 - [2. Getting Started](https://github.com/shbhuk/barycorrpy/wiki/2.-Getting-Started)
@@ -26,6 +21,16 @@ Contents :
 - [7. Exposure Meter Calculation](https://github.com/shbhuk/barycorrpy/wiki/7.-Exposure-Meter-Calculation)
 - [8. JDUTC to BJDTDB converter](https://github.com/shbhuk/barycorrpy/wiki/8.-JDUTC-to-BJDTDB-converter)
 - [9. Barycentric correction for Solar RV](https://github.com/shbhuk/barycorrpy/wiki/9.-Barycentric-correction-for-Solar-RV)
+
+### New Versions: 
+
+20180330: In [v0.2](https://github.com/shbhuk/barycorrpy/wiki/New-in-v0.2) we have also added a JDUTC_to_BJDTDB converter. 
+See [8. JDUTC to BJDTDB converter](https://github.com/shbhuk/barycorrpy/wiki/8.-JDUTC-to-BJDTDB-converter)
+
+20190801: In [v0.3](https://github.com/shbhuk/barycorrpy/wiki/New-in-v0.3) we include barycentric corrections for Solar observations, as well as reflected light observations from other Solar system objects such as Vesta, Ceres, etc. See [9. Barycentric correction for Solar RV](https://github.com/shbhuk/barycorrpy/wiki/9.-Barycentric-correction-for-Solar-RV)
+
+
+
 
 ## Citation 
 To cite using this code you can cite this paper - [RNAAS](http://iopscience.iop.org/article/10.3847/2515-5172/aaa4b7).
