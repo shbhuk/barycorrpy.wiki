@@ -10,7 +10,9 @@ To do this, it takes into consideration the following -
 7. Parallax
 8. Shapiro delay
 
-In v0.2 we have also added a JDUTC_to_BJDTDB converter. See [8. JDUTC to BJDTDB converter](https://github.com/shbhuk/barycorrpy/wiki/8.-JDUTC-to-BJDTDB-converter)
+20180330: In v0.2 we have also added a JDUTC_to_BJDTDB converter. See [8. JDUTC to BJDTDB converter](https://github.com/shbhuk/barycorrpy/wiki/8.-JDUTC-to-BJDTDB-converter)
+20190801: In v0.3 we include barycentric corrections for Solar observations, as well as reflected light observations from other Solar system objects such as Vesta, Ceres, etc. See [9. Barycentric correction for Solar RV](https://github.com/shbhuk/barycorrpy/wiki/9.-Barycentric-correction-for-Solar-RV)
+
 
 Contents : 
 
