@@ -21,6 +21,7 @@ To do this, it takes into consideration the following -
 - [7. Exposure Meter Calculation](https://github.com/shbhuk/barycorrpy/wiki/7.-Exposure-Meter-Calculation)
 - [8. JDUTC to BJDTDB converter](https://github.com/shbhuk/barycorrpy/wiki/8.-JDUTC-to-BJDTDB-converter)
 - [9. Barycentric correction for Solar RV](https://github.com/shbhuk/barycorrpy/wiki/9.-Barycentric-correction-for-Solar-RV)
+- [10. Predictive Mode](https://github.com/shbhuk/barycorrpy/wiki/10.-Predictive-Mode)
 
 ### New Versions: 
 
@@ -28,7 +29,7 @@ To do this, it takes into consideration the following -
 See [8. JDUTC to BJDTDB converter](https://github.com/shbhuk/barycorrpy/wiki/8.-JDUTC-to-BJDTDB-converter)
 
 20190801: In [v0.3](https://github.com/shbhuk/barycorrpy/wiki/New-in-v0.3) we include barycentric corrections for Solar observations, as well as reflected light observations from other Solar system objects such as Vesta, Ceres, etc. See [9. Barycentric correction for Solar RV](https://github.com/shbhuk/barycorrpy/wiki/9.-Barycentric-correction-for-Solar-RV)
-
+We also introduce a [Predictive Mode](https://github.com/shbhuk/barycorrpy/wiki/10.-Predictive-Mode)
 
 
 
