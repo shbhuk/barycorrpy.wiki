@@ -1,0 +1,39 @@
+## v0.3
+1. Include barycentric correction for the Sun in `get_BC_vel()` and `exposure_meter_BC_vel()`, by using `SolarBarycentricCorrection()` function.
+2. Switch from using Scipy constants to Astropy constants.
+3. Cache File IO for Leap second management.
+4. Predictive mode.
+5. Include `PhysicalConstants` module
+
+## v0.2.1
+
+Bug found in the bulk motion correction. 
+Error ~ 15 cm/s for Barnard star.
+Fixed with [commit](https://github.com/shbhuk/barycorrpy/commit/daabb94a97e69f6b95040680237a497144432a61).
+
+Merged with master using [pull request](https://github.com/shbhuk/barycorrpy/issues/23).
+
+Discussed in [issue](https://github.com/shbhuk/barycorrpy/issues/23)
+
+
+v0.2
+
+To install v0.2, you might need to uninstall v0.1 
+
+pip uninstall barycorrpy
+pip install barycorrpy -U
+
+* Formatting and cleaning up
+* [Include Exposure meter calculation](https://github.com/shbhuk/barycorrpy/wiki/7.-Exposure-Meter-Calculation)
+* [UTC_to_BJDTDB time converter](https://github.com/shbhuk/barycorrpy/wiki/8.-JDUTC-to-BJDTDB-converter)
+* Reduced ephem calls
+* JDUTC input as float
+* /data folder
+* vector zmeas
+* Flux weighting function
+* Using Astroquery to query SIMBAD catalogue for target input
+* Check output of sample_script and print a statement
+
+
+
+
