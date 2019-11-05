@@ -22,7 +22,7 @@ To do this, it takes into consideration the following -
 - [8. JDUTC to BJDTDB converter](https://github.com/shbhuk/barycorrpy/wiki/08.-JDUTC-to-BJDTDB-converter)
 - [9. Barycentric correction for Solar RV](https://github.com/shbhuk/barycorrpy/wiki/09.-Barycentric-correction-for-Solar-RV)
 - [10. Predictive Mode](https://github.com/shbhuk/barycorrpy/wiki/10.-Predictive-Mode)
-- [11. USNO servers are down](https://github.com/shbhuk/barycorrpy/wiki/11.-USNO-servers-are-down)
+- [11. USNO IERS servers are down](https://github.com/shbhuk/barycorrpy/wiki/11.-USNO-IERS-servers-are-down)
 
 ### New Versions: 
 
