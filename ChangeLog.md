@@ -5,6 +5,10 @@
 4. Predictive mode.
 5. Include `PhysicalConstants` module
 
+## v0.2.3
+Incorporate unit testing. 
+Hasn't been put on PyPI yet.
+
 ## v0.2.1
 
 Bug found in the bulk motion correction. 
@@ -16,7 +20,7 @@ Merged with master using [pull request](https://github.com/shbhuk/barycorrpy/iss
 Discussed in [issue](https://github.com/shbhuk/barycorrpy/issues/23)
 
 
-v0.2
+## v0.2
 
 To install v0.2, you might need to uninstall v0.1 
 
