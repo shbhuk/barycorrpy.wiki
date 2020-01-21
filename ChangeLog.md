@@ -5,6 +5,10 @@
 4. Predictive mode.
 5. Include `PhysicalConstants` module
 
+Merged with master using [pull request](https://github.com/shbhuk/barycorrpy/pull/32).
+
+
+
 ## v0.2.3
 Incorporate unit testing. 
 Hasn't been put on PyPI yet.
@@ -15,7 +19,7 @@ Bug found in the bulk motion correction.
 Error ~ 15 cm/s for Barnard star.
 Fixed with [commit](https://github.com/shbhuk/barycorrpy/commit/daabb94a97e69f6b95040680237a497144432a61).
 
-Merged with master using [pull request](https://github.com/shbhuk/barycorrpy/issues/23).
+Merged with master using [pull request](https://github.com/shbhuk/barycorrpy/pull/24).
 
 Discussed in [issue](https://github.com/shbhuk/barycorrpy/issues/23).
 
