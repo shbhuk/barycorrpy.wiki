@@ -17,7 +17,7 @@ Fixed with [commit](https://github.com/shbhuk/barycorrpy/commit/daabb94a97e69f6b
 
 Merged with master using [pull request](https://github.com/shbhuk/barycorrpy/issues/23).
 
-Discussed in [issue](https://github.com/shbhuk/barycorrpy/issues/23)
+Discussed in [issue](https://github.com/shbhuk/barycorrpy/issues/23).
 
 
 ## v0.2
