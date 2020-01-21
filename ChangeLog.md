@@ -6,7 +6,7 @@
 5. Include `PhysicalConstants` module
 
 Merged with master using [pull request](https://github.com/shbhuk/barycorrpy/pull/32).
-
+By introducing a requirement for Astropy version to be >3.2.3 we are also imposing a requirement on Python 3.x and phasing out support to 2.x.
 
 
 ## v0.2.3
