@@ -29,7 +29,7 @@ To do this, it takes into consideration the following -
 20180330: In [v0.2](https://github.com/shbhuk/barycorrpy/wiki/New-in-v0.2) we have also added a JDUTC_to_BJDTDB converter. 
 See [8. JDUTC to BJDTDB converter](https://github.com/shbhuk/barycorrpy/wiki/8.-JDUTC-to-BJDTDB-converter)
 
-202001yy: In [v0.3](https://github.com/shbhuk/barycorrpy/wiki/New-in-v0.3) we include barycentric corrections for Solar observations, as well as reflected light observations from other Solar system objects such as Vesta, Ceres, etc. See [9. Barycentric correction for Solar RV](https://github.com/shbhuk/barycorrpy/wiki/9.-Barycentric-correction-for-Solar-RV).
+202001yy: In [v0.3](https://github.com/shbhuk/barycorrpy/wiki/New-in-v0.3) we include barycentric corrections for Solar observations, as well as reflected light observations from other Solar system objects such as Vesta, Ceres, etc. See [9. Barycentric correction for Solar RVs](https://github.com/shbhuk/barycorrpy/wiki/9.-Barycentric-correction-for-Solar-RVs).
 We also introduce a [Predictive Mode](https://github.com/shbhuk/barycorrpy/wiki/10.-Predictive-Mode).
 
 
