@@ -13,6 +13,8 @@ By introducing a requirement for Astropy version to be >3.2.3 we are also imposi
 Incorporate unit testing. 
 Hasn't been put on PyPI yet.
 
+**Last version that supports Python 2 (modulo [Issue 27](https://github.com/shbhuk/barycorrpy/issues/27)**)
+
 ## v0.2.1
 
 Bug found in the bulk motion correction. 
