@@ -1,3 +1,9 @@
+## v0.3.1
+1. Add `build/` to gitignore and remove from github.
+2. Do not check for leap_update in loop for every iteration, instead just check for max(JDUTC) before the loop runs, and then set leap_update = False for every iter.
+3. Add timeout of 10s for leap update from USNO
+
+
 ## v0.3
 1. Include [barycentric correction for the Sun](https://github.com/shbhuk/barycorrpy/wiki/09.-Barycentric-correction-for-Solar-System-RVs) in `get_BC_vel()` and `exposure_meter_BC_vel()`, by using `SolarBarycentricCorrection()` function. We also include a` ReflectedLightBarycentricCorrection()` function for reflected light observations of Solar system objects to measure Solar RVs, based on the same principles as the Solar barycentric correcction. However, this last Reflected light routine has not been tested yet.
 2. Switch from using Scipy constants to Astropy constants.
