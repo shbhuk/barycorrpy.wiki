@@ -1,3 +1,15 @@
+## v0.3.5 (20210206)
+Bug with finding size of len==1 Astropy Time object after numpy and astropy update 
+https://github.com/shbhuk/barycorrpy/issues/36
+
+## v0.3.4
+For the solar system barycentric corrections, the code tried to update the leap second, since the flag didn't propagate through
+
+## v0.3.2
+Warning not propagating
+https://github.com/shbhuk/barycorrpy/pull/35
+
+
 ## v0.3.1
 1. Add `build/` to gitignore and remove from github.
 2. Do not check for leap_update in loop for every iteration, instead just check for max(JDUTC) before the loop runs, and then set leap_update = False for every iter.
