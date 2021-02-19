@@ -10,6 +10,8 @@ To do this, it takes into consideration the following -
 7. Parallax
 8. Shapiro delay
 
+There is also a video tutorial (courtesy of the [Exoplanet Modeling and Analysis Center](https://emac.gsfc.nasa.gov/) ) available [here](https://www.youtube.com/watch?v=5SqmL6TdJjs), describing how to get started with barycorrpy.
+
 ### Contents : 
 
 - [1. Installation](https://github.com/shbhuk/barycorrpy/wiki/01.-Installation)
