@@ -1,3 +1,10 @@
+
+## v0.3.6 (20210222)
+As recommended in Wright and Kanodia (2020), the time stamp for Solar RV observations should be the time of emission of the photons, and we've implemented a function `JDUTC_to_SolarEmissionTDB()` in v0.3.6 to perform this time conversion. This conversion accounts for the light travel time to place the clock at the heliocenter, in addition the Einstein delay correction.
+
+Example - 
+`result = utc_tdb.JDUTC_to_SolarEmissionTDB(JDUTC=2458000, obsname='KPNO')`
+
 ## v0.3.5 (20210206)
 Bug with finding size of len==1 Astropy Time object after numpy and astropy update 
 https://github.com/shbhuk/barycorrpy/issues/36
