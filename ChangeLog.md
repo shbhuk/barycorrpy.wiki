@@ -1,3 +1,9 @@
+## v0.3.7 (20210301)
+* Reshape output of JPL Ephemeris call through astropy get_body_barycentric_posvel()
+* Change function name for `JDUTC_to_SolarEmissionTDB` to `JDUTC_to_HJDTDB`
+* Minor formatting
+
+
 
 ## v0.3.6 (20210222)
 As recommended in Wright and Kanodia (2020), the time stamp for Solar RV observations should be the time of emission of the photons, and we've implemented a function `JDUTC_to_SolarEmissionTDB()` in v0.3.6 to perform this time conversion. This conversion accounts for the light travel time to place the clock at the heliocenter, in addition the Einstein delay correction.
