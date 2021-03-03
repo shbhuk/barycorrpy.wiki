@@ -1,3 +1,6 @@
+## v0.4.1 (20210303)
+Deprecate leap update keywords `leap_update` and `leap_dir`, since the leap second update has now been offloaded to astropy.
+
 ## v0.4.0 (20210303)
 Referenced in [issue #40](https://github.com/shbhuk/barycorrpy/issues/40), barycorrpy will now use astropy for leap second management.
 
