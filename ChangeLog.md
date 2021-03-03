@@ -1,3 +1,6 @@
+## v0.4.0 (20210303)
+Referenced in [issue #40](https://github.com/shbhuk/barycorrpy/issues/40), barycorrpy will now use astropy for leap second management.
+
 ## v0.3.7 (20210301)
 * Reshape output of JPL Ephemeris call through astropy get_body_barycentric_posvel()
 * Change function name for `JDUTC_to_SolarEmissionTDB` to `JDUTC_to_HJDTDB`
