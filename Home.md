@@ -28,12 +28,13 @@ There is also a video tutorial (courtesy of the [Exoplanet Modeling and Analysis
 
 ### New Versions: 
 
-20180330: In [v0.2](https://github.com/shbhuk/barycorrpy/wiki/New-in-v0.2) we have also added a JDUTC_to_BJDTDB converter. 
+20180330: In [v0.2](https://github.com/shbhuk/barycorrpy/wiki/ChangeLog#v02) we have also added a JDUTC_to_BJDTDB converter. 
 See [8. JDUTC to BJDTDB converter](https://github.com/shbhuk/barycorrpy/wiki/8.-JDUTC-to-BJDTDB-converter)
 
-202001yy: In [v0.3](https://github.com/shbhuk/barycorrpy/wiki/New-in-v0.3) we include barycentric corrections for Solar observations, as well as reflected light observations from other Solar system objects such as Vesta, Ceres, etc. See [9. Barycentric correction for Solar RVs](https://github.com/shbhuk/barycorrpy/wiki/9.-Barycentric-correction-for-Solar-RVs).
+202001yy: In [v0.3](https://github.com/shbhuk/barycorrpy/wiki/ChangeLog#v03) we include barycentric corrections for Solar observations, as well as reflected light observations from other Solar system objects such as Vesta, Ceres, etc. See [9. Barycentric correction for Solar RVs](https://github.com/shbhuk/barycorrpy/wiki/9.-Barycentric-correction-for-Solar-RVs).
 We also introduce a [Predictive Mode](https://github.com/shbhuk/barycorrpy/wiki/10.-Predictive-Mode).
 
+20210303: In [v0.4](https://github.com/shbhuk/barycorrpy/wiki/ChangeLog#v040-20210303) we deprecate the leap second management, as that is now implemented in `astropy`.
 
 
 ## Citation 
