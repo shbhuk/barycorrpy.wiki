@@ -1,3 +1,7 @@
+## v0.4.3 (20210729)
+1. Query Horizons using TDB JD float instead of using Astropy Time Object
+2. Add a warning based on the target name queried from Horizons. Can use this to help troubleshoot if the correct target was queried, especially in light of the majorbody/smallbody ambiguity.
+
 ## v0.4.2 (20210729)
 1. Remove print message for warning in reflected light calculations. Instead use the standard warning variable.
 2. Use separate erfa package instead of astropy.erfa
