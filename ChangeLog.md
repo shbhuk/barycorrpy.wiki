@@ -1,3 +1,7 @@
+## v0.4.1 (20210729)
+1. Remove print message for warning in reflected light calculations. Instead use the standard warning variable.
+2. Use separate erfa package instead of astropy.erfa
+
 ## v0.4.1 (20210303)
 Deprecate leap update keywords `leap_update` and `leap_dir`, since the leap second update has now been offloaded to astropy.
 
