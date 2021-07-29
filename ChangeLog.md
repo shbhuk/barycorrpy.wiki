@@ -1,4 +1,4 @@
-## v0.4.1 (20210729)
+## v0.4.2 (20210729)
 1. Remove print message for warning in reflected light calculations. Instead use the standard warning variable.
 2. Use separate erfa package instead of astropy.erfa
 
