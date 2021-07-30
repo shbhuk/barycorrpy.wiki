@@ -1,3 +1,6 @@
+## v0.4.4 (20210730)
+1. Bug fix: Added the pyerfa (>=1.7.3) requirement in barycorrpy 
+
 ## v0.4.3 (20210729)
 1. Query Horizons using TDB JD float instead of using Astropy Time Object
 2. Add a warning based on the target name queried from Horizons. Can use this to help troubleshoot if the correct target was queried, especially in light of the majorbody/smallbody ambiguity.
