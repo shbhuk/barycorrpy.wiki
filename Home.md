@@ -22,7 +22,7 @@ There is also a video tutorial (courtesy of the [Exoplanet Modeling and Analysis
 - [6. Error Management](https://github.com/shbhuk/barycorrpy/wiki/06.-Error-management)
 - [7. Exposure Meter Calculation](https://github.com/shbhuk/barycorrpy/wiki/07.-Exposure-Meter-Calculation)
 - [8. JDUTC to BJDTDB converter](https://github.com/shbhuk/barycorrpy/wiki/08.-JDUTC-to-BJDTDB-converter)
-- [9. Barycentric correction for Solar RVs](https://github.com/shbhuk/barycorrpy/wiki/09.-Barycentric-correction-for-Solar-RVs)
+- [9. Barycentric correction for Solar RVs](https://github.com/shbhuk/barycorrpy/wiki/09.-Barycentric-correction-for-Solar-System-RVs)
 - [10. Predictive Mode](https://github.com/shbhuk/barycorrpy/wiki/10.-Predictive-Mode)
 - [11. USNO IERS servers are down](https://github.com/shbhuk/barycorrpy/wiki/11.-USNO-IERS-servers-are-down)
 
