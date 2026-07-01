@@ -1,3 +1,13 @@
+## v0.5.0 (20260623)
+Ease restrictions on forward compatibility based on https://github.com/shbhuk/barycorrpy/issues/59
+
+Tested w/ python 3.9
+astropy==6.0.1
+astroquery==0.4.6
+numpy==1.22.0
+scipy==1.10.1
+
+
 ## v0.4.4 (20210730)
 1. Bug fix: Added the pyerfa (>=1.7.3) requirement in barycorrpy 
 
